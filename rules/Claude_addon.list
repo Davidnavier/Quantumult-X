@@ -1,12 +1,12 @@
-claudeusercontent.com
-claude.ai
-intercom.io
-intercom-chat.com
-anthropic.com
-gstatic.com
-google.com
-intercomcdn.com
-claude.com
-stripe.com
-stripe.network
-zohostratus.com
+host-suffix, claude.ai, AI
+host-suffix, claude.com, AI
+host-suffix, claudeusercontent.com, AI
+host-suffix, anthropic.com, AI
+host-suffix, intercom.io, AI
+host-suffix, intercom-chat.com, AI
+host-suffix, intercomcdn.com, AI
+host-suffix, stripe.com, AI
+host-suffix, stripe.network, AI
+host-suffix, zohostratus.com, AI
+host-suffix, gstatic.com, AI
+host-suffix, google.com, AI
